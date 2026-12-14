@@ -50,6 +50,22 @@ AVD, standing for Advanced Visual Design allows people to design their projects 
 * Overlapping Elements
   * Z allows you to edit and change the position of the Z axis of elements, meaning you can choose which elements will appear in front of other elements
 
+#### Animations
+* @keyframes 
+  * Will create keyframes for animations, traveling between each to create an animation
+* Animation Count
+  * How many times the animation will loop
+  * To loop endlessly, you can set the value to loop/replay
+* Key
+  * Ease: Slow, Fast, Slow
+  * Ease-in: Fast, Slow
+  * Ease-Out: Slow, Fast
+  * Linear: Smooth
+* Bezier curves
+  * Determines a curve of an animation
+* Animation Duration
+  * How long an animation lasts
+
 
 
 [text](URL)
