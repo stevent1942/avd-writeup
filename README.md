@@ -87,17 +87,8 @@ AVD, standing for Advanced Visual Design allows people to design their projects 
 
 
 
-[text](URL)
+#### Challenge 1
+While doing my project, I was in charge of hover and I couldn't get it to work, I didn't know why and I asked my groupmates for help and they also didn't know why. After I got home, I checked the code again and again. `.CLASS;hover{}` was the code I set. I felt dumb after finding out how to fix it because it was just a small error. `.CLASS:hover{}` Do you see what I messed up? Yeah, I mixed up my symbol and replaced a semi-colon instead of a colon before hover.
 
-Inline `code` snippet
-
-```language
-multi
-line
-code
-snippet
-```
-
----
-
-NOTE: to see the raw code for this file, click [here](https://raw.githubusercontent.com/hstatsep/other/main/writeups/template.md)
+#### Takeaway
+AVD are used to make your project GLISSEN with glory, enhancing the visual effects in ways CSS can't. Animation, Colors, Geomertry, and Positioning are all parts of AVD that help it stand out. Each being used for its own purpose to create a better visually appealing design. CSS basics really only allow, well the basics to decorating your project, while AVD allows even more endless creativity.
