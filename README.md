@@ -66,7 +66,8 @@ AVD, standing for Advanced Visual Design allows people to design their projects 
 * Animation Duration
   * How long an animation lasts
  
- #### My group and I did Geometry
+ #### Geometry
+ ##### My Group's Project
 * Scale
   * Decimal determines percentage
   * Value <1 will become smaller, for example 0.8 is 80% of 1, making it smaller
