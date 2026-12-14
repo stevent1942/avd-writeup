@@ -65,6 +65,24 @@ AVD, standing for Advanced Visual Design allows people to design their projects 
   * Determines a curve of an animation
 * Animation Duration
   * How long an animation lasts
+ 
+ #### My group and I did Geometry
+* Scale
+  * Decimal determines percentage
+  * Value <1 will become smaller, for example 0.8 is 80% of 1, making it smaller
+  * Value >1 will become bigger, for example 1.2 is 120% of 1, making it bigger
+* Skew
+  * X will make it “tilt” to its x axis
+  * For example, 8 will show up as | as it is flat and sideways
+  * Y will make it "tilt" towards its y-axis
+  * For example, W will show up as _ as it is flat and tilted vertically
+* Rotation
+  * Rotates elements clockwise,
+  * 90 degrees will turn it like a right angle, sideways
+  * 360 will flip it it in a circle
+  * 180 will flip it upside down
+* Hover
+   * Putting :hover{ } after and element and inputing code in the space will cause the code to take effect after hovering over that element
 
 
 
