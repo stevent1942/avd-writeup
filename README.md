@@ -10,6 +10,18 @@ AVD, standing for Advanced Visual Design allows people to design their projects 
 
 ### Notes to Remember
 
+#### Basics
+* Height changes the height of an object
+* Width changes the width of an object
+* Strong tag will bold text, `<strong>`
+* Underline tage is `<u>`, and it’ll underline text
+* `<em>` tag slants your text, as it will become italic
+* `<s>` tag can show when something is no longer correct
+* Font-size changes the size of the text
+* Box-shadow will cause an object to cast a shadow
+* Opacity will cause an object to become transparent, 0 is fully visible and 1 is invisible.
+
+
 #### Colors
 * Linear Gradients are Smooth Transition between colors
   * You can choose which colors and direction
