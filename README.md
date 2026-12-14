@@ -11,8 +11,16 @@ AVD, standing for Advanced Visual Design allows people to design their projects 
 ### Notes to Remember
 
 #### Colors
-* List
-* List
+* Linear Gradients are Smooth Transition between colors
+  * You can choose which colors and direction
+* Complementary and Tertiary Colors,
+  * Complementary colors sit on the opposite side of each other on the color wheel, such as red and cyan. (Contrast)
+  * Tertiary colors are made by mixing a primary color with a secondary color neighboring it, such as red and orange
+* Tone and Hue
+  * Tone can be adjusted by adding gray to it
+  * Hue is the color itself
+* Striped Gradients creates repeating stripes where you can set which color will be on it and how much space they take before swapping colors
+
 
 [text](URL)
 
