@@ -21,6 +21,24 @@ AVD, standing for Advanced Visual Design allows people to design their projects 
   * Hue is the color itself
 * Striped Gradients creates repeating stripes where you can set which color will be on it and how much space they take before swapping colors
 
+#### Positioning
+* Input code is opposites,
+  * Top goes bottom, 
+  * Left goes right,
+* Relative will make element stick to its normal position/original position
+* Absolute positioning makes surrounding elements ignore it.
+  * Places exactly where you want it to be on the page
+  * WIll be locked to the closest relative code
+  * Goes out of the flow, allowing other elements to move in its place (Caused Z overlap is in same place)
+* Fixed Positioning will lock the element into a certain position
+  * Kind of like sticking a sticky note on your screen
+  * Other elements will ignore it
+* Float Positioning can be used to make elements stand out from the rest
+  * Able to get pushed left or right
+* Overlapping Elements
+  * Z allows you to edit and change the position of the Z axis of elements, meaning you can choose which elements will appear in front of other elements
+
+
 
 [text](URL)
 
