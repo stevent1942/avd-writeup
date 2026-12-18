@@ -1,6 +1,6 @@
 # AVD Writeup
 
-## Name: Steven Toan
+## Name: Steven Tian
 ## Course: SEP10
 ## Period: 2
 ## Concept: AVD
